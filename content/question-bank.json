@@ -201,5 +201,95 @@
     "learning_objective": "Understand the function of deployable booms",
     "cad_unlock_hint": "boom",
     "estimated_time_sec": 35
+  },
+  {
+    "question_id": "THM-BEG-001",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "What is the main purpose of Multi-Layer Insulation (MLI) on a spacecraft?",
+    "options": [
+      {"id": "A", "text": "To generate electrical power"},
+      {"id": "B", "text": "To reduce heat transfer by radiation"},
+      {"id": "C", "text": "To provide structural strength"},
+      {"id": "D", "text": "To communicate with the ground"}
+    ],
+    "correct_option_id": "B",
+    "explanation": "MLI consists of multiple reflective layers that minimize radiative heat exchange with the space environment.",
+    "learning_objective": "Understand passive thermal control basics",
+    "cad_unlock_hint": "mli_blankets",
+    "estimated_time_sec": 35
+  },
+  {
+    "question_id": "THM-BEG-002",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "Why are radiators used on spacecraft?",
+    "options": [
+      {"id": "A", "text": "To reject waste heat to space by radiation"},
+      {"id": "B", "text": "To absorb sunlight for power"},
+      {"id": "C", "text": "To store propellant"},
+      {"id": "D", "text": "To measure attitude"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "In vacuum, radiation is the only way to permanently reject heat. Radiators provide a high-emissivity surface for that purpose.",
+    "learning_objective": "Understand heat rejection in space",
+    "cad_unlock_hint": "radiator",
+    "estimated_time_sec": 35
+  },
+  {
+    "question_id": "THM-BEG-003",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "What do heaters typically protect on a spacecraft?",
+    "options": [
+      {"id": "A", "text": "Components that would otherwise become too cold"},
+      {"id": "B", "text": "Only the solar arrays"},
+      {"id": "C", "text": "The launch vehicle"},
+      {"id": "D", "text": "Nothing – heaters are not used"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "Batteries, propellant lines, and electronics often require survival heaters when the spacecraft is in eclipse or far from the Sun.",
+    "learning_objective": "Recognize the need for active heating",
+    "cad_unlock_hint": "heaters",
+    "estimated_time_sec": 30
+  },
+  {
+    "question_id": "THM-BEG-004",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "Surface coatings (paints, finishes) are chosen mainly to control which two properties?",
+    "options": [
+      {"id": "A", "text": "Solar absorptance and infrared emittance"},
+      {"id": "B", "text": "Mass and volume only"},
+      {"id": "C", "text": "Electrical conductivity only"},
+      {"id": "D", "text": "Magnetic permeability"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "The ratio of absorptance to emittance (α/ε) determines the equilibrium temperature of a surface in space.",
+    "learning_objective": "Link optical properties to temperature control",
+    "cad_unlock_hint": "thermal_coatings",
+    "estimated_time_sec": 40
+  },
+  {
+    "question_id": "THM-BEG-005",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "In the Assembly stage, what is the thermal engineer\u2019s first visible contribution to the 3D model?",
+    "options": [
+      {"id": "A", "text": "Radiators and MLI blankets appearing on the bus"},
+      {"id": "B", "text": "Thrusters firing"},
+      {"id": "C", "text": "Antennas transmitting"},
+      {"id": "D", "text": "Reaction wheels spinning"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "At Beginner/Assembly level the thermal hardware is placed and becomes visible; detailed performance comes in later stages.",
+    "learning_objective": "Connect role progress to visible CAD",
+    "cad_unlock_hint": "radiator",
+    "estimated_time_sec": 30
   }
 ]
