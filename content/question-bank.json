@@ -1,0 +1,295 @@
+[
+  {
+    "question_id": "STR-BEG-001",
+    "role": "Structures & Mechanisms",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "mission_tags": [
+      "CubeSat",
+      "LEO"
+    ],
+    "question_text": "What is the primary function of a solar-array hinge on a CubeSat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To generate electrical power"
+      },
+      {
+        "id": "B",
+        "text": "To allow the array to fold for launch and deploy on orbit"
+      },
+      {
+        "id": "C",
+        "text": "To dissipate heat from the solar cells"
+      },
+      {
+        "id": "D",
+        "text": "To provide structural stiffness against launch loads"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "Solar-array hinges enable the panels to stow within the launch volume and then deploy once on orbit, maximizing power generation area.",
+    "learning_objective": "Understand deployable mechanisms and launch-volume constraints",
+    "cad_unlock_hint": "solar_array_hinge",
+    "estimated_time_sec": 45,
+    "source_refs": [
+      "ECSS-E-ST-32C",
+      "CubeSat Design Spec"
+    ],
+    "version": "1.0",
+    "created_by": "Grok",
+    "last_updated": "2026-12-26"
+  },
+  {
+    "question_id": "PM-BEG-001",
+    "role": "Project Manager",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "In the preliminary mission design phase, what is the primary purpose of defining clear success criteria before selecting the team?",
+    "options": [
+      {"id": "A", "text": "To finalize the launch vehicle contract"},
+      {"id": "B", "text": "To give every teammate a measurable goal that guides their subsystem work"},
+      {"id": "C", "text": "To calculate the exact mass budget in kilograms"},
+      {"id": "D", "text": "To choose the color of the spacecraft"}
+    ],
+    "correct_option_id": "B",
+    "explanation": "Clear success criteria align the entire team on what 'done' looks like and prevent scope creep during concurrent development.",
+    "learning_objective": "Understand the role of success criteria in project initiation",
+    "cad_unlock_hint": "timeline_advance",
+    "estimated_time_sec": 40
+  },
+  {
+    "question_id": "PM-BEG-002",
+    "role": "Project Manager",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "Which document typically captures the high-level objectives, constraints, and stakeholder needs at the start of a space project?",
+    "options": [
+      {"id": "A", "text": "Detailed Design Document"},
+      {"id": "B", "text": "Mission Requirements Document or Mission Statement"},
+      {"id": "C", "text": "Flight Operations Handbook"},
+      {"id": "D", "text": "Parts List"}
+    ],
+    "correct_option_id": "B",
+    "explanation": "The Mission Requirements Document (or equivalent) establishes the 'why' and top-level 'what' before detailed design begins.",
+    "learning_objective": "Identify key project initiation artifacts",
+    "cad_unlock_hint": "timeline_advance",
+    "estimated_time_sec": 35
+  },
+  {
+    "question_id": "PM-BEG-003",
+    "role": "Project Manager",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "What is the main reason a Project Manager monitors team health during concurrent subsystem development?",
+    "options": [
+      {"id": "A", "text": "To decide which solar cells to buy"},
+      {"id": "B", "text": "To detect bottlenecks early so the whole team can still advance together"},
+      {"id": "C", "text": "To write the flight software"},
+      {"id": "D", "text": "To design the thermal coatings"}
+    ],
+    "correct_option_id": "B",
+    "explanation": "In a concurrent team, one lagging role blocks stage advancement. Early detection allows reallocation or support.",
+    "learning_objective": "Appreciate the PM\u2019s role in maintaining team velocity",
+    "cad_unlock_hint": "timeline_advance",
+    "estimated_time_sec": 40
+  },
+  {
+    "question_id": "PM-BEG-004",
+    "role": "Project Manager",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "When the team is still in the Assembly stage, which action by the PM most directly helps keep everyone synchronized?",
+    "options": [
+      {"id": "A", "text": "Answering only their own technical questions and ignoring others"},
+      {"id": "B", "text": "Reviewing progress across all roles and confirming the stage-gate criteria"},
+      {"id": "C", "text": "Changing the mission destination mid-stage"},
+      {"id": "D", "text": "Ordering new thrusters without consultation"}
+    ],
+    "correct_option_id": "B",
+    "explanation": "The PM\u2019s unique view of team status is used to verify that every role has met the current stage requirements before unlocking the next difficulty band.",
+    "learning_objective": "Understand stage-gate discipline",
+    "cad_unlock_hint": "timeline_advance",
+    "estimated_time_sec": 45
+  },
+  {
+    "question_id": "PM-BEG-005",
+    "role": "Project Manager",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "What does a green status on a subsystem role typically indicate on the PM dashboard?",
+    "options": [
+      {"id": "A", "text": "The role has finished all questions for the entire mission"},
+      {"id": "B", "text": "The role has cleared the current stage questions and is ready for the next gate"},
+      {"id": "C", "text": "The role has not started yet"},
+      {"id": "D", "text": "The role is blocked and needs immediate help"}
+    ],
+    "correct_option_id": "B",
+    "explanation": "Green = current stage complete for that role. The PM uses this to decide when the whole team can advance.",
+    "learning_objective": "Read basic team-health indicators",
+    "cad_unlock_hint": "timeline_advance",
+    "estimated_time_sec": 30
+  },
+  {
+    "question_id": "STR-BEG-002",
+    "role": "Structures & Mechanisms",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "Why must the primary structure of a spacecraft survive launch loads?",
+    "options": [
+      {"id": "A", "text": "Launch loads are the highest mechanical loads the structure will ever see"},
+      {"id": "B", "text": "Orbit is more stressful than launch"},
+      {"id": "C", "text": "Only the payload needs to survive launch"},
+      {"id": "D", "text": "Structures are not designed for loads"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "Acoustic, vibration, and acceleration loads during launch are typically the design drivers for the primary structure.",
+    "learning_objective": "Recognize launch as the critical load case",
+    "cad_unlock_hint": "primary_structure",
+    "estimated_time_sec": 40
+  },
+  {
+    "question_id": "STR-BEG-003",
+    "role": "Structures & Mechanisms",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "What is a separation interface used for?",
+    "options": [
+      {"id": "A", "text": "Connecting the spacecraft to the launch vehicle and releasing it on orbit"},
+      {"id": "B", "text": "Generating power"},
+      {"id": "C", "text": "Communicating with the ground"},
+      {"id": "D", "text": "Controlling temperature"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "Separation systems (clamp bands, separation nuts, etc.) secure the spacecraft during launch and release it cleanly.",
+    "learning_objective": "Understand launch-vehicle interfaces",
+    "cad_unlock_hint": "separation_interface",
+    "estimated_time_sec": 35
+  },
+  {
+    "question_id": "STR-BEG-004",
+    "role": "Structures & Mechanisms",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "Which material property is especially important for spacecraft primary structure?",
+    "options": [
+      {"id": "A", "text": "High density only"},
+      {"id": "B", "text": "High specific stiffness and strength (stiffness/strength per unit mass)"},
+      {"id": "C", "text": "Low melting point"},
+      {"id": "D", "text": "High electrical conductivity only"}
+    ],
+    "correct_option_id": "B",
+    "explanation": "Mass is critical; materials are chosen for the best mechanical performance per kilogram.",
+    "learning_objective": "Link material selection to mass efficiency",
+    "cad_unlock_hint": "primary_structure",
+    "estimated_time_sec": 40
+  },
+  {
+    "question_id": "STR-BEG-005",
+    "role": "Structures & Mechanisms",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "What does a boom typically provide on a spacecraft?",
+    "options": [
+      {"id": "A", "text": "A way to place sensors or antennas away from the main bus"},
+      {"id": "B", "text": "Propulsion thrust"},
+      {"id": "C", "text": "Battery storage"},
+      {"id": "D", "text": "Thermal insulation only"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "Booms create physical separation for magnetometers, antennas, or instruments that need a clear field of view or reduced interference.",
+    "learning_objective": "Understand the function of deployable booms",
+    "cad_unlock_hint": "boom",
+    "estimated_time_sec": 35
+  },
+  {
+    "question_id": "THM-BEG-001",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "What is the main purpose of Multi-Layer Insulation (MLI) on a spacecraft?",
+    "options": [
+      {"id": "A", "text": "To generate electrical power"},
+      {"id": "B", "text": "To reduce heat transfer by radiation"},
+      {"id": "C", "text": "To provide structural strength"},
+      {"id": "D", "text": "To communicate with the ground"}
+    ],
+    "correct_option_id": "B",
+    "explanation": "MLI consists of multiple reflective layers that minimize radiative heat exchange with the space environment.",
+    "learning_objective": "Understand passive thermal control basics",
+    "cad_unlock_hint": "mli_blankets",
+    "estimated_time_sec": 35
+  },
+  {
+    "question_id": "THM-BEG-002",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "Why are radiators used on spacecraft?",
+    "options": [
+      {"id": "A", "text": "To reject waste heat to space by radiation"},
+      {"id": "B", "text": "To absorb sunlight for power"},
+      {"id": "C", "text": "To store propellant"},
+      {"id": "D", "text": "To measure attitude"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "In vacuum, radiation is the only way to permanently reject heat. Radiators provide a high-emissivity surface for that purpose.",
+    "learning_objective": "Understand heat rejection in space",
+    "cad_unlock_hint": "radiator",
+    "estimated_time_sec": 35
+  },
+  {
+    "question_id": "THM-BEG-003",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "What do heaters typically protect on a spacecraft?",
+    "options": [
+      {"id": "A", "text": "Components that would otherwise become too cold"},
+      {"id": "B", "text": "Only the solar arrays"},
+      {"id": "C", "text": "The launch vehicle"},
+      {"id": "D", "text": "Nothing – heaters are not used"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "Batteries, propellant lines, and electronics often require survival heaters when the spacecraft is in eclipse or far from the Sun.",
+    "learning_objective": "Recognize the need for active heating",
+    "cad_unlock_hint": "heaters",
+    "estimated_time_sec": 30
+  },
+  {
+    "question_id": "THM-BEG-004",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "Surface coatings (paints, finishes) are chosen mainly to control which two properties?",
+    "options": [
+      {"id": "A", "text": "Solar absorptance and infrared emittance"},
+      {"id": "B", "text": "Mass and volume only"},
+      {"id": "C", "text": "Electrical conductivity only"},
+      {"id": "D", "text": "Magnetic permeability"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "The ratio of absorptance to emittance (α/ε) determines the equilibrium temperature of a surface in space.",
+    "learning_objective": "Link optical properties to temperature control",
+    "cad_unlock_hint": "thermal_coatings",
+    "estimated_time_sec": 40
+  },
+  {
+    "question_id": "THM-BEG-005",
+    "role": "Thermal Control",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "question_text": "In the Assembly stage, what is the thermal engineer\u2019s first visible contribution to the 3D model?",
+    "options": [
+      {"id": "A", "text": "Radiators and MLI blankets appearing on the bus"},
+      {"id": "B", "text": "Thrusters firing"},
+      {"id": "C", "text": "Antennas transmitting"},
+      {"id": "D", "text": "Reaction wheels spinning"}
+    ],
+    "correct_option_id": "A",
+    "explanation": "At Beginner/Assembly level the thermal hardware is placed and becomes visible; detailed performance comes in later stages.",
+    "learning_objective": "Connect role progress to visible CAD",
+    "cad_unlock_hint": "radiator",
+    "estimated_time_sec": 30
+  }
+]

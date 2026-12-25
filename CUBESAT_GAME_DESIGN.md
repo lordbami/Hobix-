@@ -377,6 +377,50 @@ Difficulty increases by expanding question scope and adding constraints:
 - "Mitigation suggestion" hint button (optional)
 - Post-submit: explanation + health delta feedback
 
+#### C) Project Manager Dashboard
+
+**Layout:**
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  MISSION: [PIXEL-1 CubeSat]          Stage: 1 – ASSEMBLY          Diff: Beginner │
+│  Time in stage: 04:32                Overall Readiness: 68 %                  │
+├─────────────────────────────────────────────────────────────────────────────┤
+│  TEAM HEALTH                                                          [Refresh] │
+│  ┌──────────────┬──────────┬────────────┬──────────┬──────────────────────┐   │
+│  │ Role         │ Status   │ Progress   │ Last Ans │ Bottleneck Flag      │   │
+│  ├──────────────┼──────────┼────────────┼──────────┼──────────────────────┤   │
+│  │ Structures   │ 🟢 Green │ 5/5        │ 00:42    │ –                    │   │
+│  │ Thermal      │ 🟢 Green │ 5/5        │ 01:15    │ –                    │   │
+│  │ Power        │ 🟡 Amber │ 3/5        │ 02:08    │ Slow                 │   │
+│  │ ADCS         │ 🟢 Green │ 5/5        │ 00:55    │ –                    │   │
+│  │ Propulsion   │ 🔴 Red   │ 1/5        │ 03:40    │ Needs help           │   │
+│  │ TT&C         │ 🟢 Green │ 4/5        │ 01:02    │ –                    │   │
+│  │ C&DH         │ 🟢 Green │ 5/5        │ 00:38    │ –                    │   │
+│  │ Harness      │ 🟡 Amber │ 2/5        │ 02:50    │ –                    │   │
+│  │ FDIR         │ 🟢 Green │ 5/5        │ 01:20    │ –                    │   │
+│  │ PM (You)     │ 🟢 Green │ 5/5        │ 00:25    │ –                    │   │
+│  └──────────────┴──────────┴────────────┴──────────┴──────────────────────┘   │
+│                                                                               │
+│  STAGE GATE STATUS                                                            │
+│  Required clears: 10/10 roles   Current: 7/10   [Advance disabled]            │
+│                                                                               │
+│  DIFFICULTY CONTROL (PM only)                                                 │
+│  Current band for next stage: Beginner                                        │
+│  Your last PM answer success → recommendation: Keep Beginner / Raise to Inter │
+│  [Confirm Keep]  [Raise Difficulty]  (only enabled when gate is ready)        │
+│                                                                               │
+│  QUICK ACTIONS                                                                │
+│  [Send Assist Request to Propulsion]  [View full question log]  [Mission Brief]│
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+**Components:**
+- Mission context: mission name, current stage, difficulty band, elapsed stage time, and overall readiness
+- Team health table: role status, question progress, latest answer time, and bottleneck flags
+- Stage-gate summary: required role clears, current clears, and advance eligibility
+- PM-only difficulty controls: confirm the current band or raise it after gate readiness
+- Quick actions: assistance requests, full question history, and mission briefing
+
 ### 9.2 UI/UX Principles
 
 - **Consistency**: All role cards follow same template
