@@ -1,0 +1,43 @@
+[
+  {
+    "question_id": "STR-BEG-001",
+    "role": "Structures & Mechanisms",
+    "difficulty": "Beginner",
+    "stage": 1,
+    "mission_tags": [
+      "CubeSat",
+      "LEO"
+    ],
+    "question_text": "What is the primary function of a solar-array hinge on a CubeSat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To generate electrical power"
+      },
+      {
+        "id": "B",
+        "text": "To allow the array to fold for launch and deploy on orbit"
+      },
+      {
+        "id": "C",
+        "text": "To dissipate heat from the solar cells"
+      },
+      {
+        "id": "D",
+        "text": "To provide structural stiffness against launch loads"
+      }
+    ],
+    "correct_option_id": "B",
+    "explanation": "Solar-array hinges enable the panels to stow within the launch volume and then deploy once on orbit, maximizing power generation area.",
+    "learning_objective": "Understand deployable mechanisms and launch-volume constraints",
+    "cad_unlock_hint": "solar_array_hinge",
+    "estimated_time_sec": 45,
+    "source_refs": [
+      "ECSS-E-ST-32C",
+      "CubeSat Design Spec"
+    ],
+    "version": "1.0",
+    "created_by": "Grok",
+    "last_updated": "2026-12-26"
+  }
+]
